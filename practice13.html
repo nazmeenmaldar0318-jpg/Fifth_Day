@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+         <style>
+            h1{
+                text-align: center;
+            }
+            div{
+                text-align: center;
+                width: 250px;
+                border-radius: 10px;
+                height: 200px;
+                box-shadow:0 4px 10px gray ;
+            }
+
+            .Basic{
+                background-color:white;
+                border: 20px;
+                box-shadow: 10px 10px 10px gray;
+                margin-top: 50px;
+                transition:0.5s ;
+            }
+            @media(max-width:600px){
+                .Basic{
+                    flex-direction: column;
+                    text-align: center;
+                }
+            }
+
+            body{
+                flex-direction: row;
+                display: flex;
+                gap: 20px;
+                margin: 0;
+
+            }
+          
+            button{
+                background-color: blue;
+                padding: 10px;
+                color: azure;
+                border-radius: 10px;
+            }
+             div{
+            
+                text-align: center;
+                width: 250px;
+                
+                border-radius: 10px;
+                height: 200px;
+            }
+            body{
+                flex-direction: row;
+                display: flex;
+                gap: 20px;
+                margin: 0;
+
+            }
+             .Standerd{
+                background-color:white;
+                border: 20px;
+                box-shadow: 10px 10px 10px;
+                border-top: 4px chocolate;
+                margin-top: 50px;
+                transition: 0.5s;
+
+            }
+           
+            div{
+            
+                text-align: center;
+                width: 250px;
+                
+                border-radius: 10px;
+                height: 200px;
+            } 
+            body{
+                flex-direction: row;
+                display: flex;
+                gap: 20px;
+                margin: 0;
+
+            }
+            .premium{
+                background-color:white;
+                border: 20px;
+                box-shadow: 10px 10px 10px;
+                border-top: 4px chocolate;
+                margin-top: 50px;
+                transition: 0.5s;
+            } 
+
+            
+            .Basic{
+                border-top: 10px solid blue;
+            }
+            .premium{
+                border-top: 10px solid pink;
+            }
+            .Standerd{
+                border-top: 10px solid gold;
+            }
+         </style>
+</head>
+<body>
+    <h1>OUR COURSES</h1>
+    <div class="Basic">
+        <h2>Basic</h2>
+        <h3>₹999</h3>
+        <p>HTML</p>
+        <button type="button">Enroll</button>
+    </div>
+    
+    <div class="Standerd">
+        <h2>Basic</h2>
+        <h3>₹1,999</h3>
+        <p>HTML+CSS</p>
+        <button type="button">Enroll</button>
+    </div>
+    <div class="premium">
+        <h2>Basic</h2>
+        <h3>₹2,999</h3>
+        <p>HTML+CSS+JS</p>
+        <button type="button">Enroll</button>
+    </div>
+    
+</body>
+</html>

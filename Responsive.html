@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+margin: 0;
+            font-family: Arial;
+        }
+        header{
+            background-color: rgb(178, 228, 129);
+            width: 100%;
+            color:black;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: rgb(238, 156, 238);
+            padding: 10px;
+            width: 100%;
+            border-radius: 50px;
+            box-shadow: 10px 10px 10px black;
+
+        }
+        nav a{
+        color: white;
+        text-decoration: none;
+        padding: 5px 10px;
+        }
+        .Container{
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 20px;
+          width: 100%;
+          padding: 20px;
+
+
+
+        }
+        .Card{
+            width: 100%;
+            background-color: rgb(39, 208, 214);
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+        
+
+        }
+    .Card img{
+        padding: 20px;
+        box-shadow: 3px 3px 5px gray;
+        
+    }
+    h3{
+        font-size: 20px;
+    }
+    footer{
+        width: 100%;
+        background-color: white;
+        text-align: center;
+        color: black;
+        padding: 30px;
+    }
+    footer p{
+        background-color: antiquewhite;
+        border-radius: 10px ;
+        box-shadow: 3px 3px 5px;
+    }
+    @media(min-width:600px){
+        .Container{
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+    @media(min-width:600px){
+        .Card{
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+    }
+    
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome To MY Responsive Web Design</h1>
+        <p>The Responsive Web Design(RWD)Will Open Mobile(📱),Tablet(💻),and Desktop(🖥️)</p>
+    
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Service</a>
+        <a href="">Content</a>
+        
+    </nav>
+    <main>
+        <div class="Container">
+            <div class="Card">
+         <img src="c:\Users\ADMIN\Downloads\images (6).jpg" width="250px">
+         <h3>Flowers</h3>
+           <p>The Nature Is Peacefully</p>
+        </div>
+
+
+        
+            <div class="Card">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdoneSzCmtCUAu3Met_qvXu7W4rCWaEHf8WsRdCtk5TLeX0uNZ94a1kP39&s=10" width="250px">
+         <h3>Nature</h3>
+         <p>The Nature Is Peacefully</p>
+            </div>
+            
+            <div class="Card">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdoneSzCmtCUAu3Met_qvXu7W4rCWaEHf8WsRdCtk5TLeX0uNZ94a1kP39&s=10" width="250px">
+         <h3>Nature</h3>
+         <p>The Nature Is Peacefully</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>@ copy right reserved for kle campus</p>
+    </footer>
+</body>
+</html>
